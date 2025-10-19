@@ -1,0 +1,21 @@
+assets/external/
+__pycache__/
+.web
+*.py[cod]
+*.db
+.states
+
+# Firebase credentials
+firebase_service.json
+firebase.json
+firebase_config.json
+
+# Environment files
+.env
+
+# Reflex & build directories
+.reflex/
+build/
+__pycache__/
+*.pyc
+
